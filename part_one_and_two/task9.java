@@ -1,0 +1,22 @@
+public class task9 
+{
+    private String firstName;
+    private String lastName;
+
+    public Person(String firstName, String lastName) {
+        this.firstName = firstName;
+        this.lastName = lastName;
+    }
+
+    protected String getFirstName() {
+        return firstName;
+    }
+
+    String getLastName() {
+        return lastName;
+    }
+
+    String getFullName() {   // только это поменял!
+        return firstName + " " + lastName;
+    }
+}
